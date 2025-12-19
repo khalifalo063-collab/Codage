@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Galerie Produits</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+
+<header>
+    <h1>🛍️ Boutique</h1>
+    <div class="actions">
+        <button id="themeToggle">🌙</button>
+        <button id="cartBtn">🛒 (<span id="cartCount">0</span>)</button>
+    </div>
+</header>
+
+<section class="gallery">
+    <div class="card fade">
+        <img src="https://via.placeholder.com/250" alt="">
+        <h2>Produit A</h2>
+        <p>Très bon produit</p>
+        <span class="price">15</span>
+        <button class="add">Ajouter</button>
+    </div>
+
+    <div class="card fade">
+        <img src="https://via.placeholder.com/250" alt="">
+        <h2>Produit B</h2>
+        <p>Produit premium</p>
+        <span class="price">25</span>
+        <button class="add">Ajouter</button>
+    </div>
+
+    <div class="card fade">
+        <img src="https://via.placeholder.com/250" alt="">
+        <h2>Produit C</h2>
+        <p>Meilleure vente</p>
+        <span class="price">35</span>
+        <button class="add">Ajouter</button>
+    </div>
+</section>
+
+<!-- PANIER -->
+<div class="cart hidden" id="cart">
+    <h2>Panier</h2>
+    <ul id="cartItems"></ul>
+    <p>Total : <span id="total">0</span> €</p>
+    <button id="closeCart">Fermer</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
